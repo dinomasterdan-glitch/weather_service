@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.agents/
+.matplotlib_cache/
+.venv/
+venv/
+.vercel/
+today_temperature.png

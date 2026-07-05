@@ -1,0 +1,8 @@
+.git/
+.agents/
+.matplotlib_cache/
+__pycache__/
+*.pyc
+today_temperature.png
+.venv/
+venv/
